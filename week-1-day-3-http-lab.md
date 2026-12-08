@@ -23,7 +23,6 @@
 **Screenshot:** (we'll add this later)
 
 
-
 ---
 
 ## Step 2: Check cookies
@@ -37,5 +36,49 @@
 - Most of the rest had neither flag (mostly tracking and analytics cookies)
 
 **Meaning:** Secure means a cookie is only sent over HTTPS. HttpOnly means JavaScript can't read it, which protects against theft by malicious scripts. Session cookies matter most, because stealing one can let an attacker act as the user.
+
+**Screenshot:** (we'll add this later)
+
+
+---
+
+## Step 3: Use curl to read headers
+
+**Did:** Ran `curl -I https://example.com`, then `curl -I http://google.com` in Terminal. The `-I` flag asks for headers only, not the page.
+
+**Saw:**
+- example.com: HTTP/2 200, plus headers like content-type and server (cloudflare)
+- google.com over plain HTTP: HTTP/1.1 301 Moved Permanently, with a Location header pointing to http://www.google.com/
+
+**Meaning:** 200 means OK, here is the page. 301 means the page moved permanently, and the Location header is the new address. The HTTP/2 vs HTTP/1.1 part is the protocol version. The number after it is the status code, which is what answers my request.
+
+**Screenshot:** (we'll add this later)
+
+
+---
+
+## Step 4: View a website's certificate
+
+**Did:** Clicked the icon at the left of the address bar, then Connection is secure, then Certificate is valid.
+
+**Saw:**
+- Issued to: *.foxnews.com (a wildcard, so it covers subdomains)
+- Issued by: Let's Encrypt
+- Valid from Nov 7, 2026 to Feb 5, 2027 (about 90 days)
+
+**Meaning:** The certificate proves the site's identity, signed by a trusted certificate authority (CA). An expired certificate, or one issued to the wrong domain, can signal a misconfigured or fake site.
+
+**Screenshot:** (we'll add this later)
+
+
+---
+
+## Step 5: Trigger a 404
+
+**Did:** Opened the Network tab, then visited example.com/nothing-here.
+
+**Saw:** Status 404 for the nothing-here request. The page looked normal in the browser, but the status code showed the error.
+
+**Meaning:** 404 means Not Found. A 4xx code means the request was the problem. Analysts read status codes, not just what the page looks like.
 
 **Screenshot:** (we'll add this later)
