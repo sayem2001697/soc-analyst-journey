@@ -82,3 +82,31 @@
 **Meaning:** 404 means Not Found. A 4xx code means the request was the problem. Analysts read status codes, not just what the page looks like.
 
 **Screenshot:** (we'll add this later)
+
+
+---
+
+## Step 6: TryHackMe Pre Security
+
+**Did:** Worked through the Pre Security rooms, including Offensive Security Intro (used dirb to find a hidden page, then read a defender's dashboard alert) and Careers in Cyber.
+
+**Saw:** Dirb found two pages on a practice site, one returning 200 and one returning 301. On the defender side, an alert showed the attacker's IP address.
+
+**Meaning:** The same activity looks different from each side. An attacker scans for hidden pages, and a defender sees it as an alert in a log.
+
+---
+
+## What I learned
+- How to read a real HTTP request and response, not just a web page
+- What the common status codes mean: 200, 301, 304, 404
+- What the Secure and HttpOnly cookie flags protect against
+- How a certificate shows who vouches for a website
+
+## What confused me
+- HTTP/2 vs HTTP/1.1 next to the status code. I worked out that the first part is the protocol version and the number is the real answer.
+- Why a page can look normal but still return an error code
+- Where to find the padlock. In new Chrome it is a sliders icon.
+
+## Next
+- Finish the remaining Pre Security networking rooms
+- Add screenshots to each step
