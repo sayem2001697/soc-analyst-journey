@@ -7,7 +7,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - Week 1: Networking and OS basics (TryHackMe Pre Security)
 
 ## Write-ups
-- [Week 1, Day 3: HTTP lab](week-1-day-3-http-lab.md) (coming soon)
+- [Week 1, Day 3: HTTP lab](week-1-day-3-http-lab.md) 
 
 ## Tools I'm using
 - TryHackMe, Professor Messer, Chrome DevTools, Terminal (curl)
