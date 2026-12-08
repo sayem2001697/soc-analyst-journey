@@ -21,3 +21,21 @@
 **Meaning:** A 304 means the server told my browser "your saved copy is still good," so the page wasn't sent again. The If-Modified-Since and If-None-Match headers are how my browser asked that question.
 
 **Screenshot:** (we'll add this later)
+
+
+
+---
+
+## Step 2: Check cookies
+
+**Did:** Opened the Network tab, clicked the first request, and opened its Cookies view to check the Secure and HttpOnly columns.
+
+**Saw:**
+- About 20 cookies on the site
+- Only 1 cookie had both HttpOnly and Secure ticked
+- Several had Secure only, including the session cookie (fx_session_id), which also had SameSite=Lax
+- Most of the rest had neither flag (mostly tracking and analytics cookies)
+
+**Meaning:** Secure means a cookie is only sent over HTTPS. HttpOnly means JavaScript can't read it, which protects against theft by malicious scripts. Session cookies matter most, because stealing one can let an attacker act as the user.
+
+**Screenshot:** (we'll add this later)
