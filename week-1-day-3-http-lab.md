@@ -86,15 +86,6 @@
 
 ---
 
-## Step 6: TryHackMe Pre Security
-
-**Did:** Worked through the Pre Security rooms, including Offensive Security Intro (used dirb to find a hidden page, then read a defender's dashboard alert) and Careers in Cyber.
-
-**Saw:** Dirb found two pages on a practice site, one returning 200 and one returning 301. On the defender side, an alert showed the attacker's IP address.
-
-**Meaning:** The same activity looks different from each side. An attacker scans for hidden pages, and a defender sees it as an alert in a log.
-
----
 
 ## What I learned
 - How to read a real HTTP request and response, not just a web page
@@ -108,5 +99,4 @@
 - Where to find the padlock. In new Chrome it is a sliders icon.
 
 ## Next
-- Finish the remaining Pre Security networking rooms
-- Add screenshots to each step
+- Finish Week 1 networking basics (next write-up)
