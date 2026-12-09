@@ -20,7 +20,7 @@
 
 **Meaning:** A 304 means the server told my browser "your saved copy is still good," so the page wasn't sent again. The If-Modified-Since and If-None-Match headers are how my browser asked that question.
 
-**Screenshot:** (we'll add this later)
+![Step 1: Network tab headers](images/step1-network.png)
 
 
 ---
@@ -37,8 +37,7 @@
 
 **Meaning:** Secure means a cookie is only sent over HTTPS. HttpOnly means JavaScript can't read it, which protects against theft by malicious scripts. Session cookies matter most, because stealing one can let an attacker act as the user.
 
-**Screenshot:** (we'll add this later)
-
+*Screenshot not included because cookie values are private session data.*
 
 ---
 
@@ -52,7 +51,7 @@
 
 **Meaning:** 200 means OK, here is the page. 301 means the page moved permanently, and the Location header is the new address. The HTTP/2 vs HTTP/1.1 part is the protocol version. The number after it is the status code, which is what answers my request.
 
-**Screenshot:** (we'll add this later)
+![Step 3: curl headers](images/step3-curl.png)
 
 
 ---
@@ -68,7 +67,7 @@
 
 **Meaning:** The certificate proves the site's identity, signed by a trusted certificate authority (CA). An expired certificate, or one issued to the wrong domain, can signal a misconfigured or fake site.
 
-**Screenshot:** (we'll add this later)
+![Step 4: TLS certificate](images/step4-certificate.png)
 
 
 ---
@@ -81,7 +80,7 @@
 
 **Meaning:** 404 means Not Found. A 4xx code means the request was the problem. Analysts read status codes, not just what the page looks like.
 
-**Screenshot:** (we'll add this later)
+![Step 5: 404 in Network tab](images/step5-404.png)
 
 
 ---
