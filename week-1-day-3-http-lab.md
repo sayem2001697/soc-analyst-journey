@@ -1,4 +1,4 @@
-# Week 1, Day 3: HTTP Hands-On Lab
+#  HTTP Hands-On Lab
 
 **Goal:** See how web traffic really looks using browser DevTools and curl.
 
