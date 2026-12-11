@@ -7,7 +7,8 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - Networking and OS basics 
 
 ## Write-ups
-- [HTTP lab](http-lab.md) 
+- [HTTP lab](http-lab.md)
+- [Linux lab](linux-lab.md)
 
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
