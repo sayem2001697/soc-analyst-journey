@@ -14,6 +14,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
 - Wazuh home lab (see my `soc-wazuh-home-lab` repo)
+- Wireshark (packet capture)
 
 ## Goal
 Entry-level SOC analyst role.
