@@ -9,6 +9,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 ## Write-ups
 - [HTTP lab](http-lab.md)
 - [Linux lab](linux-lab.md)
+- [Wireshark lab](wireshark-lab.md)
 
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
