@@ -10,6 +10,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [HTTP lab](http-lab.md)
 - [Linux lab](linux-lab.md)
 - [Wireshark lab](wireshark-lab.md)
+- [Linux permissions and processes lab](linux-permissions-lab.md)
 
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
