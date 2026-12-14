@@ -12,6 +12,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Wireshark lab](wireshark-lab.md)
 - [Linux permissions and processes lab](linux-permissions-lab.md)
 - [Linux log analysis lab](linux-log-analysis-lab.md)
+- [Wireshark port scan lab](wireshark-port-scan-lab.md)
 
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
