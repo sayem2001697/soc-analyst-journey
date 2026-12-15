@@ -4,7 +4,7 @@
 I'm learning to become a SOC (Security Operations Center) analyst. This repo holds my labs, notes and write-ups, in my own words.
 
 ## Currently working on
-- Networking and OS basics 
+- Security concepts and attacks
 
 ## Write-ups
 - [HTTP lab](http-lab.md)
