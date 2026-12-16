@@ -18,6 +18,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Password attack log analysis lab](password-attack-log-analysis-lab.md)
 - [Web attack log analysis lab](web-attack-log-analysis-lab.md)
 - [Log normalization and timeline lab](log-normalization-and-timeline-lab.md)
+- [Brute-force login investigation lab](brute-force-login-investigation-lab.md)
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
 - Wazuh home lab (see my `soc-wazuh-home-lab` repo)
