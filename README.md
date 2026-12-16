@@ -16,6 +16,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Windows event log analysis lab](windows-event-log-lab.md)
 - [File hash and URL check lab](file-hash-and-url-check-lab.md)
 - [Password attack log analysis lab](password-attack-log-analysis-lab.md)
+- [Web attack log analysis lab](web-attack-log-analysis-lab.md)
 
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
