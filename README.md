@@ -21,6 +21,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Brute-force login investigation lab](brute-force-login-investigation-lab.md)
 - [Threat intelligence and IOC enrichment lab](threat-intelligence-ioc-enrichment-lab.md)
 - [Email header and link investigation lab](email-header-and-link-investigation-lab.md)
+- [Endpoint process and persistence investigation lab](endpoint-process-and-persistence-investigation-lab.md)
   
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
