@@ -23,6 +23,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Email header and link investigation lab](email-header-and-link-investigation-lab.md)
 - [Endpoint process and persistence investigation lab](endpoint-process-and-persistence-investigation-lab.md)
 - [Investigation report: brute-force login](investigation-report-brute-force-login.md)
+- [Brute-Force Login Detection with Splunk](splunk-brute-force-detection-lab.md)
   
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
