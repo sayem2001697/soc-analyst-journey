@@ -4,7 +4,7 @@
 I'm learning to become a SOC (Security Operations Center) analyst. This repo holds my labs, notes and write-ups, in my own words.
 
 ## Currently working on
-- Log analysis and investigation
+- SIEM searching and detection with Splunk
 
 ## Write-ups
 - [HTTP lab](http-lab.md)
