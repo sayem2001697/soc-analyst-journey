@@ -4,7 +4,8 @@
 I'm learning to become a SOC (Security Operations Center) analyst. This repo holds my labs, notes and write-ups, in my own words.
 
 ## Currently working on
-- SIEM searching and detection with Splunk
+- Network and endpoint investigation (Suricata, Zeek, Sysmon events in Splunk)
+- Alert triage and writing tickets
 
 ## Write-ups
 - [HTTP lab](http-lab.md)
