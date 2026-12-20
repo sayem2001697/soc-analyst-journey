@@ -26,6 +26,7 @@ I'm learning to become a SOC (Security Operations Center) analyst. This repo hol
 - [Brute-Force Login Detection with Splunk](splunk-brute-force-detection-lab.md)
 - [Brute-Force Dashboard and Alert in Splunk](splunk-dashboard-and-alert-lab.md)
 - [Brute Force Detection in a SIEM](brute-force-detection-in-a-siem.md)
+- [Network and Endpoint Investigation](network-and-endpoint-investigation.md)
   
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
