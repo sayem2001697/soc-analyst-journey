@@ -55,6 +55,15 @@ Subject: Urgent: Verify your account within 24 hours
 - **Meaning:** "No classification" means nobody has flagged the page. It is not a safety guarantee, so I read the other clues too. A safe page usually has few connections, an old domain, and a plain page. A phishing page is often the opposite: many connections, a brand-new domain, and a fake login box. The redirect from http to https was normal.
 - **Verdict:** Clean.
 
+## MITRE ATT&CK mapping
+| Technique | ID | Where I saw it |
+|---|---|---|
+| Phishing | T1566 | Fake bank email with urgent subject |
+| Spoofing the sender (From does not match Return-Path) | T1566 | From uses the bank domain, Return-Path uses another domain |
+
+## False positive notes
+An email can fail SPF, DKIM or DMARC and still be harmless. Examples are a newsletter sent through a marketing service, or a company that forgot to set up its email records. What made this one phishing was the combination: three failures, mismatched sender domains, and an urgent request to verify an account. One clue alone is not enough for a verdict.
+
 ## What I learned
 - Read the authentication results first, then compare From and Return-Path.
 - Never click a suspicious link. Scan it in a sandbox instead.
