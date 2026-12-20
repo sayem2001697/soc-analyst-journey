@@ -1,7 +1,9 @@
 
 # SOC Analyst Journey
 
-I'm learning to become a SOC (Security Operations Center) analyst. This repo holds my labs, notes and write-ups, in my own words.
+I'm an aspiring SOC (Security Operations Center) analyst. This repo holds my hands-on labs and investigation write-ups, written in my own words. All data in the write-ups is made up, so nothing here belongs to a real person or company.
+
+**Skills practiced:** log analysis, Splunk searches (SPL), Wireshark, Suricata and Zeek, Sysmon endpoint hunting, alert triage, incident write-ups, MITRE ATT&CK mapping.
 
 ## Currently working on
 - Network and endpoint investigation (Suricata, Zeek, Sysmon events in Splunk)
