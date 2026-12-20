@@ -141,6 +141,9 @@ tags:
 | Backdoor account | T1136 Create Account |
 | Data theft | T1041 Exfiltration Over C2 Channel |
 
+## False positive notes
+Many failed logins are not always an attack. A user who forgot their password, a script with an old saved password, or a monitoring tool that checks the login page can all create bursts of failures. What made this case a real attack was the pattern: very many failures from one address in a short time, followed by a successful login. To reduce false alarms, I would raise the failure threshold, ignore known monitoring addresses, and only raise the severity when a success follows the failures.
+
 ## Incident summary (What, When, Who, Impact, Action)
 
 - **What:** An attacker guessed the password of one account, moved to the file server by Remote Desktop and stole data.
