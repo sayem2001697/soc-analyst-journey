@@ -99,4 +99,4 @@
 - Where to find the padlock. In new Chrome it is a sliders icon.
 
 ## Next
-- Finish Week 1 networking basics (next write-up)
+- Capture and read real network traffic in Wireshark (next write-up)
