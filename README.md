@@ -9,27 +9,39 @@ I'm an aspiring SOC (Security Operations Center) analyst. This repo holds my han
 - Network and endpoint investigation (Suricata, Zeek, Sysmon events in Splunk)
 - Alert triage and writing tickets
 
-## Write-ups
-- [HTTP lab](http-lab.md)
-- [Linux lab](linux-lab.md)
-- [Wireshark lab](wireshark-lab.md)
-- [Linux permissions and processes lab](linux-permissions-lab.md)
-- [Linux log analysis lab](linux-log-analysis-lab.md)
-- [Wireshark port scan lab](wireshark-port-scan-lab.md)
-- [Windows event log analysis lab](windows-event-log-lab.md)
-- [File hash and URL check lab](file-hash-and-url-check-lab.md)
-- [Password attack log analysis lab](password-attack-log-analysis-lab.md)
-- [Web attack log analysis lab](web-attack-log-analysis-lab.md)
-- [Log normalization and timeline lab](log-normalization-and-timeline-lab.md)
-- [Brute-force login investigation lab](brute-force-login-investigation-lab.md)
-- [Threat intelligence and IOC enrichment lab](threat-intelligence-ioc-enrichment-lab.md)
-- [Email header and link investigation lab](email-header-and-link-investigation-lab.md)
-- [Endpoint process and persistence investigation lab](endpoint-process-and-persistence-investigation-lab.md)
+## Labs
+
+### Linux (terminal)
+1. [Linux basics](linux-lab.md)
+2. [Linux permissions and processes](linux-permissions-lab.md)
+3. [Linux log analysis](linux-log-analysis-lab.md)
+
+### Windows and network
+4. [Windows event log analysis](windows-event-log-lab.md)
+5. [Wireshark basics](wireshark-lab.md)
+6. [Wireshark port scan](wireshark-port-scan-lab.md)
+
+### Web and passwords
+7. [HTTP](http-lab.md)
+8. [Web attack log analysis](web-attack-log-analysis-lab.md)
+9. [Password attack log analysis](password-attack-log-analysis-lab.md)
+10. [Brute-force login investigation](brute-force-login-investigation-lab.md)
+
+### Investigation skills
+11. [Log normalization and timeline](log-normalization-and-timeline-lab.md)
+12. [File hash and URL check](file-hash-and-url-check-lab.md)
+13. [Threat intelligence and IOC enrichment](threat-intelligence-ioc-enrichment-lab.md)
+14. [Email header and link investigation](email-header-and-link-investigation-lab.md)
+15. [Endpoint process and persistence investigation](endpoint-process-and-persistence-investigation-lab.md)
+
+### Splunk (SIEM)
+16. [Brute-force login detection with Splunk](splunk-brute-force-detection-lab.md)
+17. [Brute-force dashboard and alert in Splunk](splunk-dashboard-and-alert-lab.md)
+
+### Investigation reports
 - [Investigation report: brute-force login](investigation-report-brute-force-login.md)
-- [Brute-Force Login Detection with Splunk](splunk-brute-force-detection-lab.md)
-- [Brute-Force Dashboard and Alert in Splunk](splunk-dashboard-and-alert-lab.md)
-- [Brute Force Detection in a SIEM](brute-force-detection-in-a-siem.md)
-- [Network and Endpoint Investigation](network-and-endpoint-investigation.md)
+- [Brute force detection in a SIEM](brute-force-detection-in-a-siem.md)
+- [Network and endpoint investigation](network-and-endpoint-investigation.md)
   
 ## Tools I'm using
 - Chrome DevTools, Terminal (curl)
